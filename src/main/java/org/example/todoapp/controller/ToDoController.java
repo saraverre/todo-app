@@ -13,7 +13,7 @@ import java.util.List;
 @RequestMapping("/api/todo")
 @RestController
 @RequiredArgsConstructor
-public class toDoController {
+public class ToDoController {
     private final ToDoService toDoService;
 
     @GetMapping

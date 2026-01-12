@@ -59,6 +59,12 @@
             <artifactId>javamelody-spring-boot4-starter</artifactId>
             <version>2.6.0</version>
         </dependency>
+        <dependency>
+            <groupId>de.flapdoodle.embed</groupId>
+            <artifactId>de.flapdoodle.embed.mongo.spring4x</artifactId>
+            <version>4.22.0</version>
+            <scope>test</scope>
+        </dependency>
     </dependencies>
 
     <build>
